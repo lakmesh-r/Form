@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class = 'container'>
         <div class ="apply_box">
@@ -13,7 +15,7 @@
             </h1>
             <form >
                 <div class = "form-container">
-                    <div class = form-control>
+                    <div class = "form-control">
                         <label for = 'firstName'>First Name:</label>
                         <input type = "text" 
                         id = 'firstName' 
@@ -39,21 +41,19 @@
                     </div>
                     <div class = 'form-control'>
                         <label for = 'job_role'>Job Role:</label>
-                        <select id = "job_role" name="job_role" required>
-                            
-                            <option value="">Select Job role</option>
-                            <option> Fullstack Devoloper</option>
-                            <option> Devoloper </option>
-                            <option> Frontend Devoloper</option>
+                        <select id="job_role" name="job_role" required>
+                            <option value="">Select Job Role</option>
+                            <option value="fullstack">Full Stack Developer</option>
+                            <option value="backend">Backend Developer</option>
+                            <option value="frontend">Frontend Developer</option>
                         </select>
                         
                     </div>
                     <div class="form-control">
                         <label for="address">Address:</label>
                         <textarea
-        
-                        id = address
-                        name = address
+                        id = "address"
+                        name = "address"
                         rows="4"
                         cols="50"
                         placeholder="Enter Your Address"
@@ -79,7 +79,7 @@
                     <label for="upload">Upload CV</label>
                     <input type="file"
                     id = "upload"
-                    name = "uplaod"
+                    name = "upload"
                     required>
                 </div>
                 <div class ="button-container">

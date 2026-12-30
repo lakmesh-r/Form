@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Application Box */
+.apply_box {
+    max-width: 600px;
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.apply_box h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #222;
+    text-align: center;
+}
+
+/* Form Layout */
+.form-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Form Controls */
+.form-control {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Labels */
+.form-control label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input, Select and Textarea */
+.form-control input,
+.form-control select,
+.form-control textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+}
+
+/* Focus Effect */
+.form-control input:focus,
+.form-control select:focus,
+.form-control textarea:focus {
+    border-color: #3516b0;
+    box-shadow: 0 0 4px rgba(53, 22, 176, 0.3);
+}
+
+/* Address Field */
+.form-control textarea {
+    resize: vertical;
+}
+
+/* Button Container */
+.button-container {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Submit Button */
+.button-container button {
+    background-color: #3516b0;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.button-container button:hover {
+    background-color: #241080;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .form-container {
+        grid-template-columns: 1fr;
+    }
+
+    .button-container {
+        grid-column: span 1;
+    }
+
+    .apply_box {
+        padding: 20px;
+    }
+}
